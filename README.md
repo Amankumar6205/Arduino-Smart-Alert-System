@@ -12,6 +12,7 @@ An Arduino-based smart security alert system developed and tested using Autodesk
 
 Received third place for this project at the Arduino Innovate event.
 
+
 📌 Project Overview
 
 The system monitors its surroundings using a PIR motion sensor and an ultrasonic sensor. Arduino UNO processes the sensor readings and activates different LED and buzzer alerts according to the programmed conditions.
