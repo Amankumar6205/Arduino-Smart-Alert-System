@@ -89,4 +89,4 @@ Electronics & Communication Engineering
 GitHub: "Amankumar62051" (https://github.com/Amankumar62051)
 
 🔗 Simulation Link
-
+https://www.tinkercad.com/things/iuWxhzxGuyA-arduino-based-smart-alert-system
