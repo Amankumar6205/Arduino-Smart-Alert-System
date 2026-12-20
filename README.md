@@ -11,6 +11,8 @@ An Arduino-based smart security alert system developed and tested using Autodesk
 3rd Place – Arduino Innovate
 
 Received third place for this project at the Arduino Innovate event.
+![Arduino Innovate Certificate]
+(Certificate_Arduino_innovation.jpeg)
 
 
 📌 Project Overview
